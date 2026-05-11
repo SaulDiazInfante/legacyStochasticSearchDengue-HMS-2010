@@ -1,0 +1,118 @@
+I_10: !!python/object/apply:numpy.core.multiarray.scalar
+- &id001 !!python/object/apply:numpy.dtype
+  args:
+  - f8
+  - 0
+  - 1
+  state: !!python/tuple
+  - 3
+  - <
+  - null
+  - null
+  - null
+  - -1
+  - -1
+  - 0
+- !!binary |
+  AAAAAAAA8D8=
+I_20: !!python/object/apply:numpy.core.multiarray.scalar
+- *id001
+- "\0\0\0\0\0\04@"
+S_0: !!python/object/apply:numpy.core.multiarray.scalar
+- *id001
+- !!binary |
+  AAAAAABi4UA=
+Lambda_M: !!python/object/apply:numpy.core.multiarray.scalar
+- *id001
+- !!binary |
+  AAAAAGzqEUE=
+Lambda_S: !!python/object/apply:numpy.core.multiarray.scalar
+- *id001
+- !!binary |
+  mZmZmZmZI0A=
+Lambda_m1: !!python/object/apply:numpy.core.multiarray.scalar
+- *id001
+- !!binary |
+  4XoUrkfhuj8=
+Lambda_m2: !!python/object/apply:numpy.core.multiarray.scalar
+- *id001
+- !!binary |
+  H4XrUbge3T8=
+M_10: !!python/object/apply:numpy.core.multiarray.scalar
+- *id001
+- "\0\0\0\0\0\04@"
+M_20: !!python/object/apply:numpy.core.multiarray.scalar
+- *id001
+- "\0\0\0\0\0\0>@"
+M_s0: !!python/object/apply:numpy.core.multiarray.scalar
+- *id001
+- !!binary |
+  AAAAAABM/UA=
+Rec_0: !!python/object/apply:numpy.core.multiarray.scalar
+- *id001
+- "\0\0\0\0\0\0\0\0"
+S_m10: !!python/object/apply:numpy.core.multiarray.scalar
+- *id001
+- !!binary |
+  AAAAAAAwsUA=
+S_m20: !!python/object/apply:numpy.core.multiarray.scalar
+- *id001
+- "\0\0\0\0\0\0\0\0"
+T: 60
+Y_m1_c0: !!python/object/apply:numpy.core.multiarray.scalar
+- *id001
+- "\0\0\0\0\0\0\0\0"
+Y_m1_h0: !!python/object/apply:numpy.core.multiarray.scalar
+- *id001
+- "\0\0\0\0\0\0\0\0"
+Y_m2_c0: !!python/object/apply:numpy.core.multiarray.scalar
+- *id001
+- "\0\0\0\0\0\0\0\0"
+alpha_c: !!python/object/apply:numpy.core.multiarray.scalar
+- *id001
+- !!binary |
+  RKx1CcmK2j8=
+alpha_h: !!python/object/apply:numpy.core.multiarray.scalar
+- *id001
+- !!binary |
+  q5/jcxux7T8=
+b: !!python/object/apply:numpy.core.multiarray.scalar
+- *id001
+- !!binary |
+  bayIJj2pOkA=
+beta_H: !!python/object/apply:numpy.core.multiarray.scalar
+- *id001
+- !!binary |
+  AGNJQ9vupT8=
+beta_M: !!python/object/apply:numpy.core.multiarray.scalar
+- *id001
+- !!binary |
+  TbcCroV9Vj8=
+h: !!python/object/apply:numpy.core.multiarray.scalar
+- *id001
+- !!binary |
+  b3ao51/PKD8=
+mu_H: !!python/object/apply:numpy.core.multiarray.scalar
+- *id001
+- !!binary |
+  wQ8ByAn8MD8=
+mu_M: !!python/object/apply:numpy.core.multiarray.scalar
+- *id001
+- !!binary |
+  qR/AtDjZ4D8=
+p: !!python/object/apply:numpy.core.multiarray.scalar
+- *id001
+- !!binary |
+  mpmZmZmZqT8=
+sigma: !!python/object/apply:numpy.core.multiarray.scalar
+- *id001
+- !!binary |
+  IvsdywarB0A=
+theta: !!python/object/apply:numpy.core.multiarray.scalar
+- *id001
+- !!binary |
+  25Q5njo2tj8=
+z0: !!python/object/apply:numpy.core.multiarray.scalar
+- *id001
+- !!binary |
+  zczMzMzM8D8=

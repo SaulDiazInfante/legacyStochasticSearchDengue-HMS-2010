@@ -1,0 +1,57 @@
+I_10: 1.0
+I_20: 1.0
+S_0: 34881.25065047196
+Lambda_M: !!python/object/apply:numpy.core.multiarray.scalar
+- &id001 !!python/object/apply:numpy.dtype
+  args:
+  - f8
+  - 0
+  - 1
+  state: !!python/tuple
+  - 3
+  - <
+  - null
+  - null
+  - null
+  - -1
+  - -1
+  - 0
+- !!binary |
+  +VCxLhro6UA=
+Lambda_S: 9.523127427578846
+Lambda_S_m1: 1.0581252697309824
+M_10: !!python/object/apply:numpy.core.multiarray.scalar
+- *id001
+- !!binary |
+  ZobV23prfUA=
+M_20: !!python/object/apply:numpy.core.multiarray.scalar
+- *id001
+- !!binary |
+  03meiyCulEA=
+M_s0: !!python/object/apply:numpy.core.multiarray.scalar
+- *id001
+- !!binary |
+  R/pW7L5f8kA=
+Rec_0: 0.0
+S_m1_0: 3875.916738941327
+T: 53
+Y_m1_c0: 1.0
+Y_m1_h0: 1.0
+alpha_c: 0.5884617927056145
+alpha_h: 1.4425663676248133
+b: !!python/object/apply:numpy.core.multiarray.scalar
+- *id001
+- !!binary |
+  Ho3wgAfJL0A=
+beta_H: 0.049886437134554006
+beta_M: 0.019401909572361195
+h: !!python/object/apply:numpy.core.multiarray.scalar
+- *id001
+- !!binary |
+  b3ao51/PKD8=
+mu_H: 0.000273
+mu_M: 0.6867881540919999
+p: 0.05
+sigma: 2.4441174715848084
+theta: 0.6924774141292425
+z0: 0.15000000000000002
