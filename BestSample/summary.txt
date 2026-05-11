@@ -1,0 +1,17 @@
+Best accepted sample
+========================================
+Saved at        : 2026-05-09 16:02:09.918549
+Sample index    : 192382
+R_zero          : 1.949742
+error_DF        : 48.8033
+error_DHF       : 12.4920
+total_error     : 61.2952
+z_max           : 530.7209
+
+Files
+----------------------------------------
+  parameters.yml
+  t.npy
+  solution.npy
+  fitting_plot.png
+  populations_grid.png
